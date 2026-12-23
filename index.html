@@ -300,6 +300,28 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
   .hero .actions { justify-content: center; }
   h1 { font-size: clamp(29px, 7vw, 42px); }
 }
+
+/* Compact navigation and responsive introduction */
+header .container { width: min(1280px, 94%); }
+nav { min-height: 64px; gap: 20px; }
+.logo { font-size: 14px; white-space: nowrap; }
+.nav-links { gap: 16px; font-size: 13px; flex-wrap: nowrap; }
+.hero { padding: 55px 0 65px; }
+.hero h1 { font-size: clamp(32px, 4.7vw, 58px); overflow-wrap: anywhere; }
+.hero .actions { margin-top: 24px; }
+.structural-testing p + p { margin-top: 8px; }
+@media (max-width: 1050px) {
+  nav { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 0; }
+  .nav-links { flex-wrap: wrap; gap: 8px 16px; justify-content: flex-start; }
+}
+@media (max-width: 700px) {
+  .hero { padding: 35px 0 45px; }
+  .hero h1 { font-size: clamp(28px, 6vw, 40px); }
+  .logo { white-space: normal; overflow-wrap: anywhere; }
+}
+
+.hero-links { display:flex; flex-wrap:wrap; gap:10px; }
+.hero-links .btn { white-space:nowrap; }
 </style>
 </head>
 
@@ -308,7 +330,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
 <header>
   <div class="container">
     <nav>
-      <a class="logo" href="#home">M. YOUSEFZADEHBAGHBANI</a>
+      <a class="logo" href="#home">M. Yousefzadehbaghbani</a>
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#education">Education</a>
@@ -345,10 +367,12 @@ src="https://avatars.githubusercontent.com/u/231580985?v=4"
         computational structural engineering, and advanced
         structural systems.
       </p>
-      <div class="actions">
-        <a class="btn" href="#research">Explore My Research</a>
-        <a class="btn btn-outline" href="Mohammadreza.Yousefzadehbaghbani.CV.pdf" download>Download CV</a>
-        <a class="btn btn-outline" href="#contact">Get in Touch</a>
+      <div class="actions hero-links">
+        <a class="btn" href="mailto:mohammadrezayousefzadeh1378@gmail.com">Email Me</a>
+        <a class="btn btn-outline" download="" href="Mohammadreza.Yousefzadehbaghbani.CV.pdf">Download CV</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/mohammadreza-yousefzadehbaghbani/" rel="noopener" target="_blank">LinkedIn</a>
+        <a class="btn btn-outline" href="https://scholar.google.com/citations?hl=en&amp;user=6X-fQ0IAAAAJ" rel="noopener" target="_blank">Google Scholar</a>
+        <a class="btn btn-outline" href="#research">Explore My Research</a>
       </div>
     </div>
   </div>
@@ -540,24 +564,17 @@ src="https://avatars.githubusercontent.com/u/231580985?v=4"
     <h2>Technical Skills</h2>
 
     <div class="skills-grid">
-      <div class="item">
-        <h3>Structural Modeling</h3>
-        <p>Abaqus, ETABS, SAP2000, SolidWorks</p>
+      <div class="item structural-testing">
+        <h3>Structural &amp; Earthquake Engineering Testing</h3>
+        <p><strong>Testing Equipment:</strong> Shake Tables, Servo-Hydraulic Actuators, Universal Testing Machines (UTM).</p>
+        <p><strong>Experimental Methods:</strong> Quasi-Static Cyclic Loading, Structural Laboratory Testing.</p>
+        <p><strong>Instrumentation &amp; Data Acquisition:</strong> Load Cells, LVDTs, Strain Gauges, Accelerometers, Data Acquisition Systems (DAQ).</p>
       </div>
-      <div class="item">
-        <h3>Programming</h3>
-        <p>Python, Python scripting for Abaqus, C++</p>
-      </div>
-      <div class="item">
-        <h3>Experimental Research</h3>
-        <p>Structural testing, soil testing, UCS,
-        direct shear, oedometer testing</p>
-      </div>
-      <div class="item">
-        <h3>Data Analysis</h3>
-        <p>Experimental data analysis, experimental–numerical
-        comparison, regression and classification</p>
-      </div>
+      <div class="item"><h3>Geotechnical Laboratory Testing</h3><p>Unconfined Compressive Strength (UCS), Direct Shear Testing, Oedometer Testing.</p></div>
+      <div class="item"><h3>Finite Element &amp; Structural Modeling</h3><p>Abaqus, ETABS, SAP2000, SolidWorks.</p></div>
+      <div class="item"><h3>Programming &amp; Computational Tools</h3><p>Python, Python Scripting for Abaqus, C++.</p></div>
+      <div class="item"><h3>Experimental Data Analysis &amp; Validation</h3><p>Experimental Data Processing, Experimental–Numerical Comparison.</p></div>
+      <div class="item"><h3>Machine Learning</h3><p>Supervised Learning, Regression, Classification.</p></div>
     </div>
   </div>
 </section>
@@ -589,6 +606,7 @@ download>Download CV</a>
   <div class="container">
     <p>Mohammadreza Yousefzadehbaghbani</p>
     <p>Academic Portfolio · Earthquake Engineering</p>
+    <!-- Revision: laboratory skills and compact navigation -->
     <p>© 2026</p>
   </div>
 </footer>

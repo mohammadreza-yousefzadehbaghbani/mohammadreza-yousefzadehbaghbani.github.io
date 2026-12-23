@@ -279,6 +279,27 @@ footer p { opacity: .8; }
 }
   .nav-links { flex-wrap: wrap; justify-content: flex-end; }
 @media (max-width: 700px) { .nav-links { justify-content: flex-start; } }
+
+header .container { width: min(1280px, 94%); }
+.logo { white-space: nowrap; flex-shrink: 0; font-size: 13px; }
+.nav-links { gap: clamp(10px, 1.4vw, 22px); flex-wrap: nowrap; align-items: center; }
+.nav-links a { white-space: nowrap; }
+section, #home { scroll-margin-top: 90px; }
+h1 { overflow-wrap: anywhere; }
+.section-links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: -12px 0 24px; color: var(--blue); font-size: 14px; }
+.section-links a, .item p a { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+@media (max-width: 1050px) {
+  nav { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 0; }
+  .nav-links { flex-wrap: wrap; justify-content: flex-start; gap: 6px 16px; }
+  section, #home { scroll-margin-top: 140px; }
+}
+@media (max-width: 700px) {
+  header { position: static; }
+  section, #home { scroll-margin-top: 12px; }
+  .hero .actions { justify-content: center; }
+  h1 { font-size: clamp(29px, 7vw, 42px); }
+}
 </style>
 </head>
 
@@ -293,12 +314,8 @@ footer p { opacity: .8; }
         <a href="#education">Education</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#editorial">Editorial</a>
-        <a href="#innovation">Innovation</a>
-        <a href="#awards">Awards</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#coursework">Coursework</a>
+        <a href="#teaching">Experience</a>
+        <a href="#awards">Achievements</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </div>
@@ -330,6 +347,7 @@ src="https://avatars.githubusercontent.com/u/231580985?v=4"
       </p>
       <div class="actions">
         <a class="btn" href="#research">Explore My Research</a>
+        <a class="btn btn-outline" href="Mohammadreza.Yousefzadehbaghbani.CV.pdf" download>Download CV</a>
         <a class="btn btn-outline" href="#contact">Get in Touch</a>
       </div>
     </div>
@@ -465,6 +483,7 @@ src="https://avatars.githubusercontent.com/u/231580985?v=4"
 <div class="container">
 <div class="section-label">05 / Teaching Experience</div>
 <h2>Teaching Experience</h2>
+<div class="section-links"><a href="#teaching">Teaching</a><a href="#editorial">Editorial Service</a><a href="#innovation">Engineering Innovation</a></div>
 <div class="item"><div class="date">SEP 2024 – PRESENT</div><h3>Teaching Assistant – Design of Steel Structures I</h3><p>Islamic Azad University, Tehran, Iran</p><p>Supervisor: Dr. Farhang Farahbod</p></div>
 <div class="item"><div class="date">SEP 2024 – PRESENT</div><h3>Teaching Assistant – Design of Steel Structures II</h3><p>Islamic Azad University, Tehran, Iran</p><p>Supervisor: Dr. Farhang Farahbod</p></div>
 <div class="item"><div class="date">SEP 2026 – PRESENT</div><h3>Teaching Assistant – Mechanics of Materials I</h3><p>Islamic Azad University, Tehran, Iran</p><p>Supervisor: Dr. Mahboobeh Pirizadeh</p></div>
@@ -491,6 +510,7 @@ src="https://avatars.githubusercontent.com/u/231580985?v=4"
 <div class="container">
 <div class="section-label">08 / Honours &amp; Awards</div>
 <h2>Honours &amp; Awards</h2>
+<div class="section-links"><a href="#awards">Awards</a><a href="#certificates">Certificates</a><a href="#coursework">Coursework</a></div>
 <div class="item"><h3>Academic Distinctions</h3><p>Ranked 1st in the M.Sc. program in Earthquake Engineering (GPA: 18.79/20).</p><p>Named Outstanding Student and Researcher at Islamic Azad University and the Faculty of Engineering in 2023 and 2024.</p><p>Received direct admission and a merit-based scholarship to the M.Sc. program in Earthquake Engineering (2024).</p></div>
 </div>
 </section>

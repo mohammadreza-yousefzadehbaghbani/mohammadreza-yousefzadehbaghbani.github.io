@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic portfolio of Mohammadreza Yousefzadehbaghbani, Earthquake Engineering researcher.">
+  <title>Mohammadreza Yousefzadehbaghbani | Academic Portfolio</title>
+
+  <style>
+    :root {
+      --navy: #142b45;
+      --blue: #315d83;
+      --ink: #263445;
+      --muted: #718096;
+      --paper: #ffffff;
+      --soft: #f3f6f9;
+      --line: #e3e9ef;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--blue); }
+
+    .hero {
+      background: var(--soft);
+      padding: 100px 0 90px;
+    }
+
+    .hero-content { max-width: 800px; }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      color: var(--blue);
+      margin-bottom: 24px;
+    }
+
+    .intro {
+      color: #536273;
+      font-size: 16px;
+      max-width: 740px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 5px;
+      background: var(--navy);
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border: 1px solid var(--navy);
+    }
+
+    section { padding: 75px 0; }
+
+    section:nth-of-type(even) { background: #fafbfd; }
+
+    .section-label {
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-family: Georgia, serif;
+      font-size: 31px;
+      margin: 8px 0 30px;
+    }
+
+    h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .text {
+      color: #596777;
+      max-width: 850px;
+    }
+
+    .research-card, .item {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .research-card p, .item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 15px;
+    }
+
+    .tag {
+      background: #edf3f8;
+      color: var(--blue);
+      padding: 5px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    .date {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    ul.details {
+      padding-left: 20px;
+      margin-top: 12px;
+      color: #596777;
+      font-size: 14px;
+    }
+
+    ul.details li { margin-bottom: 6px; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 35px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer p { opacity: .8; }
+
+    @media(max-width: 700px) {
+      nav { align-items: flex-start; padding: 18px 0; flex-direction: column; }
+      .nav-links { gap: 12px; }
+      .hero { padding: 65px 0; }
+      section { padding: 55px 0; }
+      .skills-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">M. YOUSEFZADEHBAGHBANI</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Academic Portfolio</div>
+      <h1>Mohammadreza<br>Yousefzadehbaghbani</h1>
+      <div class="subtitle">
+        M.Sc. Student in Earthquake Engineering
+      </div>
+      <p class="intro">
+        My academic background is in Earthquake Engineering,
+        with research experience in experimental and numerical
+        investigation of Light Steel Frame (LSF) structural systems.
+        My interests extend to seismic performance assessment,
+        computational structural engineering, and advanced
+        structural systems.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#research">Explore My Research</a>
+        <a class="btn btn-outline" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container">
+    <div class="section-label">01 / About</div>
+    <h2>About Me</h2>
+    <p class="text">
+      I am an M.Sc. student in Earthquake Engineering at Islamic
+      Azad University, West Tehran Branch, Iran, currently ranked
+      first in my academic program.
+      My research combines experimental investigation,
+      numerical simulation, and computational analysis
+      in structural engineering.
+    </p>
+    <br>
+    <p class="text">
+      My current thesis focuses on the experimental and numerical
+      investigation of Light Steel Frame (LSF) structural systems
+      at the Structural and Earthquake Engineering Laboratory
+      of the Building and Housing Research Center (BHRC).
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <div class="section-label">02 / Academic Background</div>
+    <h2>Education</h2>
+
+    <div class="item">
+      <div class="date">SEP 2024 – EXPECTED AUG 2027</div>
+      <h3>M.Sc. in Earthquake Engineering</h3>
+      <p>Islamic Azad University, West Tehran Branch, Tehran, Iran</p>
+      <p>GPA: 18.79/20 · Ranked 1st</p>
+      <p>Supervisor: Dr. Farhang Farahbod</p>
+      <p><strong>Thesis:</strong> Experimental and Numerical Investigation
+      of Light Steel Frame (LSF) Structural Systems</p>
+    </div>
+
+    <div class="item">
+      <div class="date">SEP 2019 – FEB 2024</div>
+      <h3>B.Sc. in Civil Engineering</h3>
+      <p>Islamic Azad University, Yadegar-e-Imam Khomeini
+      (Shahr-e-Rey) Branch, Iran</p>
+      <p>GPA: 17.55/20 · Ranked 2nd</p>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="container">
+    <div class="section-label">03 / Research</div>
+    <h2>Research Experience</h2>
+
+    <div class="research-card">
+      <div class="date">SEP 2026 – PRESENT</div>
+      <h3>Experimental and Numerical Investigation of LSF Systems</h3>
+      <p>Structural and Earthquake Engineering Laboratory, BHRC, Iran</p>
+      <ul class="details">
+        <li>Experimental investigation of Light Steel Frame structural systems.</li>
+        <li>Structural laboratory testing and analysis of observed behavior.</li>
+        <li>Development of Abaqus-based finite element models.</li>
+        <li>Comparison of numerical predictions with experimental observations.</li>
+        <li>Experimental data analysis and preparation of research findings.</li>
+      </ul>
+    </div>
+
+    <div class="research-card">
+      <div class="date">SEP 2024 – SEP 2026</div>
+      <h3>Geopolymer Stabilization of Carbonate Sandy Soils</h3>
+      <p>Islamic Azad University, Tehran, Iran</p>
+      <ul class="details">
+        <li>Soil laboratory testing and analysis of experimental results.</li>
+        <li>UCS, direct shear, and oedometer testing.</li>
+        <li>Contribution to manuscript preparation and interpretation of FESEM–EDS and XRD results.</li>
+      </ul>
+    </div>
+
+    <div class="section-label" style="margin-top:35px">
+      Research Interests
+    </div>
+
+    <div class="research-card">
+      <h3>Core Research Areas</h3>
+      <div class="tag-list">
+        <span class="tag">Light Steel Frame Structures</span>
+        <span class="tag">Seismic Performance</span>
+        <span class="tag">Structural Dynamics</span>
+        <span class="tag">Nonlinear Finite Element Modeling</span>
+        <span class="tag">Experimental–Numerical Validation</span>
+        <span class="tag">Structural Reliability</span>
+        <span class="tag">Timber Structures</span>
+        <span class="tag">Timber–Steel Hybrid Systems</span>
+        <span class="tag">Performance-Based Design</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="container">
+    <div class="section-label">04 / Publications</div>
+    <h2>Selected Publications</h2>
+
+    <div class="item">
+      <div class="date">2026 · PEER-REVIEWED JOURNAL ARTICLE</div>
+      <h3>Performance Evaluation of Slag and Volcanic Ash Based
+      Geopolymer Binders for Stabilization of Carbonate Sandy Soils</h3>
+      <p>
+        Naserifar, A., Golbabaee, P., & Yousefzadehbaghbani, M. (2026).
+        <em>Geotechnical and Geological Engineering</em>, Springer.
+      </p>
+      <p>DOI: <a href="https://doi.org/10.1007/s10706-026-03745-y"
+      target="_blank" rel="noopener">10.1007/s10706-026-03745-y</a></p>
+      <p>Contribution: manuscript preparation, soil laboratory testing,
+      data analysis, and interpretation of experimental results.</p>
+    </div>
+
+    <div class="item">
+      <div class="date">MANUSCRIPT IN PREPARATION</div>
+      <h3>Experimental and Numerical Investigation of Light Steel Frame
+      (LSF) Structural Systems</h3>
+      <p>Yousefzadehbaghbani, M., & Farahbod, F.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-label">05 / Technical Expertise</div>
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid">
+      <div class="item">
+        <h3>Structural Modeling</h3>
+        <p>Abaqus, ETABS, SAP2000, SolidWorks</p>
+      </div>
+      <div class="item">
+        <h3>Programming</h3>
+        <p>Python, Python scripting for Abaqus, C++</p>
+      </div>
+      <div class="item">
+        <h3>Experimental Research</h3>
+        <p>Structural testing, soil testing, UCS,
+        direct shear, oedometer testing</p>
+      </div>
+      <div class="item">
+        <h3>Data Analysis</h3>
+        <p>Experimental data analysis, experimental–numerical
+        comparison, regression and classification</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-label">06 / Contact</div>
+    <h2>Get in Touch</h2>
+    <p class="text">
+      I welcome academic discussions, research collaborations,
+      and opportunities in structural and earthquake engineering.
+    </p>
+    <div class="actions">
+      <!-- Replace these placeholders with your real contact details -->
+      <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email Me</a>
+      <a class="btn btn-outline" href="YOUR_LINKEDIN_URL"
+      target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="YOUR_GOOGLE_SCHOLAR_URL"
+      target="_blank" rel="noopener">Google Scholar</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>Mohammadreza Yousefzadehbaghbani</p>
+    <p>Academic Portfolio · Earthquake Engineering</p>
+    <p>© 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>

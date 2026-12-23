@@ -248,7 +248,13 @@
     }
 
     footer p { opacity: .8; }
-
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  gap: 48px;
+}
     @media(max-width: 700px) {
       nav { align-items: flex-start; padding: 18px 0; flex-direction: column; }
       .nav-links { gap: 12px; }
@@ -256,6 +262,44 @@
       section { padding: 55px 0; }
       .skills-grid { grid-template-columns: 1fr; }
     }
+                   .hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  gap: 48px;
+}
+.hero .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  gap: 48px;
+}
+.hero-content {
+  flex: 1;
+}
+.profile-photo {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 8px 30px rgba(20,43,69,0.15);
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .hero .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+}
   </style>
 </head>
 
